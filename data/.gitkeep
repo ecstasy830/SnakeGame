@@ -1,0 +1,2 @@
+# 运行时由 DatabaseManager 在本目录生成 data/snake.db
+# 数据库文件不提交；sql/schema.sql 必须提交
